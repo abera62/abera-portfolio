@@ -59,7 +59,7 @@ section {
 
 .logo:hover {
     transform: scale(1.05);
-    color: #fb4f14;
+   
     opacity: 0.9;
 }
 .logo-accent {
